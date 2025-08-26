@@ -1,17 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Assignment 1 - Rock Paper Scissors</title>
-    </head>
-    <body>
-        <h1>
-            Greetings!
-        </h1>
-        <p1>
-            Results will be displayed in console.
-        </p1>
-    </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game">
+        <div class="player">
+            <h1>PLAYER</h1>
+            <div class="choose">
+                <img src="rock.png">
+                <img src="paper.png">
+                <img src="scissors.png">
+                <div class="btns">
+                    <button class="btnPlay">Play</button>
+                    
+                    <!-- <button class="btn">Rock</button>
+                    <button class="btn">Paper</button>
+                    <button class="btn">Scissors</button> --> 
+                    <!--  CREATED VIA DOM IN JS  -->
+                </div>
+            </div>
+            <p id="playerText"></p>
+        </div>
+        <div class="computer">
+            <h1>COMPUTER</h1>
+            <img id="computerImg">
+            <p id="computerText"></p>
+            
+        </div>
+        <div class="results">
+            <h1>RESULTS</h1>
+            <div class="points">
+                <p id="playerScore"></p>
+                <p id="computerScore"></p>
+            </div>
+        </div>
     <script src="main.js"></script>
+</body>
 </html>
